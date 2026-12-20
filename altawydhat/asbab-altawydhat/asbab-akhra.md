@@ -52,24 +52,4 @@ icon: circle-sort-down
 
 <p align="right">يتم تعويض العميل بفارق المبلغ و تحميل التعويض علي المندوب</p>
 
-<h3 align="center">البيانات المطلوبة في التكت</h3>
-
-{% hint style="success" %}
-<p align="center"><strong>Order ID</strong></p>
-{% endhint %}
-
-{% hint style="success" %}
-<p align="center"><strong>Order Date</strong></p>
-{% endhint %}
-
-{% hint style="success" %}
-<p align="center"><strong>Compensation Amount</strong></p>
-{% endhint %}
-
-{% hint style="success" %}
-<p align="center"><strong>Compensation Reason</strong></p>
-{% endhint %}
-
-{% hint style="success" %}
-<p align="center"><strong>Item Name</strong></p>
-{% endhint %}
+<h3 align="center"></h3>
